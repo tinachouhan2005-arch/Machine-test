@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Curd</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="container mt-5">
+        <div class="row">
+            <div class="col-md-5 mb-5">
+                <div class="card">
+                    <div class="card-body">
+                        <form id="stdForm">
+                            <div class="form-group">
+                                <lable for="fname">First Name</lable>
+                                <input required type="text" class="form-control" id="fname">
+                            </div>
+
+                            <div class="form-group">
+                                <lable for="lname">Last Name</lable>
+                                <input required type="text" class="form-control" id="lname">
+                            </div>
+
+                            <div class="form-group">
+                                <lable for="email">Email</lable>
+                                <input required type="text" class="form-control"  id="email">
+                            </div>
+
+                            <div class="form-group">
+                                <lable for="contact">Contact</lable>
+                                <input required type="text" class="form-control" id="contact">
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-sm btn-block" id="addBtn">Add Student</button>
+                            <button type="button" class="btn btn-primary btn-sm btn-block d-none" id="updateBtn">Update Student</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-8">
+                <div class="card">
+                    <div class="card-body">
+                        <table class="table table-border">
+                            <thead>
+                                <tr>
+                                   <th>Sr.No</th>
+                                   <th>First Name</th>
+                                   <th>Last Name</th>
+                                   <th>E-Mail</th>
+                                   <th>Contact</th>
+                                   <th>Edit</th>
+                                   <th>Remove</th> 
+                                </tr>
+                            </thead>
+                            <tbody id="stdList">
+                                <!-- <tr>
+                                    <td>1</td>
+                                    <td>Johan</td>
+                                    <td>Deo</td>
+                                    <td>johan@gmail.com</td>
+                                    <td>3456789234</td>
+                                    <td class="text-center"><i class="fa-solid fa-2x fa-pen-to-square" role="button"></i></td>
+                                    <td class="text-center"><i class="fa-solid fa-2x fa-trash" role="button"></i></td>
+                                </tr> -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="./assets/js/app.js"></script>
+</body>
+</html>
